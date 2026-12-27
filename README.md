@@ -1,5 +1,7 @@
 # MD Image Embed
 
+[See my plugins and tools in English on mzsh.me](https://mzsh.me/g/en/works/)
+
 [在 mzsh.me 查看我的更多插件与工具](https://mzsh.me/g/works/)
 
 MDImageEmbed 是一个 Obsidian 插件，可将 Markdown 文件中的本地图片转换为 Base64 内嵌格式。适用于导出笔记、发布博客或分享文档，无需依赖外部图片文件。
